@@ -44,9 +44,9 @@ Arduino IDE and required libraries
 
 ## 6. Demo
 
-<img width="1200" height="1600" alt="5" src="https://github.com/user-attachments/assets/881b6681-fd91-4cf2-9b36-5487233a3463" />
-<img width="1536" height="1024" alt="ckt" src="https://github.com/user-attachments/assets/a5c8c7b3-f288-4b01-95a2-7724cbe92a96" />
-<img width="1200" height="1600" alt="3" src="https://github.com/user-attachments/assets/6012465a-fd29-4389-9d18-4d6db9de6965" />
+<img width="600" height="800" alt="5" src="https://github.com/user-attachments/assets/881b6681-fd91-4cf2-9b36-5487233a3463" />
+<img width="750" height="512" alt="ckt" src="https://github.com/user-attachments/assets/a5c8c7b3-f288-4b01-95a2-7724cbe92a96" />
+<img width="600" height="800" alt="3" src="https://github.com/user-attachments/assets/6012465a-fd29-4389-9d18-4d6db9de6965" />
 
 ## 7. Challenges and future improvements
 
