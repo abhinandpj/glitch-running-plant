@@ -52,6 +52,9 @@ Arduino IDE and required libraries
 https://github.com/user-attachments/assets/4b6bff9a-16a5-4322-9b0c-9cc96776e9f7
 
 
+https://github.com/user-attachments/assets/b2a8b1e4-dfab-4539-b7f6-12947f2ecad8
+
+
 https://github.com/user-attachments/assets/82277a5d-0a7a-4ca0-a875-9e43e1807eba
 
 
