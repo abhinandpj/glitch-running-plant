@@ -10,10 +10,49 @@
 
 ## 2. Project overview
 
-- **Project title:Funny esp32 based running plant bot**
+- **Project title:Funny esp32 based running plant bot named as kunjontemon**
 - **Problem statement:People walk into walls, robots bump into everything, and rain surprises everyone! Our mission is to build a smart robot that can detect obstacles, sense rain, move safely, and even talk when something happens, because why should humans have all the fun?**
 - **Proposed solution:We propose SmartSense, an ESP32-powered smart robot that can see trouble coming (well, almost! ). Using ultrasonic sensors, it detects obstacles and controls its motors to navigate safely. A rain sensor detects water, while the speaker announces what's happening through funny voice messages. It brings together sensing, movement, and talking in one little robot — because even robots deserve a voice!**
 - **Who benefits from this project? the plant community**
+- KUNJONTEMON – Smart Voice-Assisted Autonomous Robot
+
+Project Description
+
+KUNJONTEMON is an innovative smart robotic vehicle developed using an ESP32 microcontroller. The main objective of this project is to create an autonomous robot that can detect obstacles, identify rain or water, move automatically, and communicate with people through voice announcements.
+
+The robot uses ultrasonic sensors to detect obstacles in its surroundings. When an obstacle is detected, the ESP32 processes the sensor information and controls the motors through an L298N motor driver to stop or change direction, helping the robot avoid collisions.
+
+Another important feature of KUNJONTEMON is its rain detection system. A rain sensor detects water droplets and sends signals to the ESP32. When rain is detected, the robot automatically plays a recorded voice announcement through its speaker. For example, it can say "NIGESHHH! VELLAM!" to alert people about water or rainfall.
+
+The voice announcement system uses a microSD card to store audio recordings, while an I2S audio amplifier and speaker reproduce the recorded messages. Different audio files can be programmed for different sensor conditions, making the robot more interactive and entertaining.
+
+The complete robot is built using an ESP32 development board, ultrasonic sensors, a rain sensor, an L298N motor driver, DC geared motors, an SD card module, an I2S audio amplifier, a speaker, a battery and a robotic chassis.
+
+How It Works
+
+When the robot is switched on, the ESP32 initializes all the connected sensors, motors and audio components. The ultrasonic sensors continuously measure the distance between the robot and nearby objects. If an obstacle is detected within the programmed distance, the ESP32 sends commands to the motor driver to stop or change the robot's direction.
+
+At the same time, the rain sensor monitors its sensing surface. When water droplets are detected, the sensor sends a signal to the ESP32. The controller then accesses the corresponding audio file from the SD card and plays the recorded announcement through the speaker.
+
+The robot combines automatic movement, environmental sensing and voice communication into one integrated system.
+
+How It Is Produced
+
+The project is developed by first assembling the robotic chassis and attaching the DC motors and wheels. The L298N motor driver is connected to the motors and ESP32 to control movement. Ultrasonic sensors are mounted on the robot to detect obstacles, and a rain sensor is installed to identify water droplets.
+
+Next, the SD card module and I2S audio amplifier are connected to the ESP32. Recorded voice messages are stored on the microSD card. The Arduino IDE is used to develop and upload the program that connects all the components and controls their operation.
+
+Finally, each component is tested separately before integrating the complete system. The robot is tested for obstacle detection, automatic movement, rain detection and voice announcements.
+
+Main Features
+
+- Automatic obstacle detection and avoidance.
+- Rain and water detection.
+- Voice announcements based on sensor inputs.
+- Automatic motor control.
+- Recorded audio playback using an SD card.
+- Real-time sensor monitoring.
+- Interactive voice-based communication.
 
 ## 3. Technical details
 
